@@ -1,0 +1,3 @@
+- Users are able to signup (given valid data) and login (with correct credentials/authorization) and logout of accounts
+- Users are able to create, view, update and delete SPOTS based on specific authorization requirements for each operation (except view)
+- Users are able to create, view, update and delete REVIEWS for individual spots based on specific authorization requirements for each operation (except view).
